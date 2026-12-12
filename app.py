@@ -118,15 +118,14 @@ with st.sidebar:
 
 # ================= MAIN AREA =================
 if not st.session_state.active_materi_id:
-    st.header("Selamat Datang di Smart Study Assistant 👋")
+    st.header(Selamat Datang di Smart Study Assistant)
     st.markdown(
         """
         Ubah slide presentasi atau modul PDF kuliahmu menjadi **ringkasan terstruktur**, **flashcard interaktif**, dan **latihan soal otomatis** dalam hitungan detik.
 
         **Cara Mulai:**
-        1. Masukkan **Gemini API Key** di menu sebelah kiri (atau isi di file `.env`).
-        2. Unggah file materi kuliah berformat `.pdf` atau `.pptx`.
-        3. Klik **Proses Materi** dan mulai belajar!
+        1. Unggah file materi kuliah berformat `.pdf` atau `.pptx`.
+        2. Klik **Proses Materi** dan mulai belajar!
         """
     )
 else:

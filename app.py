@@ -118,7 +118,7 @@ with st.sidebar:
 
 # ================= MAIN AREA =================
 if not st.session_state.active_materi_id:
-    st.header(Selamat Datang di Smart Study Assistant)
+    st.header("Selamat Datang di Smart Study Assistant")
     st.markdown(
         """
         Ubah slide presentasi atau modul PDF kuliahmu menjadi **ringkasan terstruktur**, **flashcard interaktif**, dan **latihan soal otomatis** dalam hitungan detik.

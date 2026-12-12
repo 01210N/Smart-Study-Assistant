@@ -62,15 +62,15 @@ if "quiz_submitted" not in st.session_state:
 
 # ================= SIDEBAR =================
 with st.sidebar:
-    st.title("🎓 Smart Study AI")
+    st.title("Smart Study AI")
     st.caption("Asisten Belajar & Generator Kuis dari PDF/PPT")
 
     st.divider()
-    st.subheader("📤 Unggah Materi Baru")
+    st.subheader("Unggah Materi Baru")
     uploaded_file = st.file_uploader("Pilih file PDF atau PPTX", type=["pdf", "pptx"])
     num_questions = st.slider("Jumlah Soal Kuis", min_value=3, max_value=10, value=5)
 
-    if st.button("✨ Proses Materi", type="primary", use_container_width=True):
+    if st.button("Proses Materi", type="primary", use_container_width=True):
         if not uploaded_file:
             st.warning("Silakan pilih file PDF atau PPTX terlebih dahulu.")
         else:
